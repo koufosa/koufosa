@@ -15,9 +15,9 @@ I enjoy turning raw data into useful insights, building predictive models, and e
 
 ## Selected Projects
 
-### [Football Recruitment & Player Similarity](https://github.com/koufosa/football-player-similarity)
+### [Football Recruitment & Player Similarity](https://github.com/koufosa/football-recruitment-ml)
 
-*Applied machine learning · Sports analytics · Collaborative research*
+*Applied machine learning · Sports analytics · Research*
 
 Exploring how match-event data can support football scouting through an interpretable nearest-neighbor model.
 
@@ -29,7 +29,7 @@ Built a pipeline for player-level feature engineering, per-90 normalization, fea
 
 `Python` `Pandas` `NumPy` `scikit-learn` `KNN`
 
-[**Explore repository →**](https://github.com/koufosa/football-player-similarity) · [Research report](https://github.com/koufosa/football-player-similarity/blob/main/Reports/MidStage_Report.pdf)
+[**Explore repository →**](https://github.com/koufosa/football-recruitment-ml)
 
 ---
 
