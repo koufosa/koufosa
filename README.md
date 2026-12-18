@@ -15,6 +15,24 @@ I enjoy turning raw data into useful insights, building predictive models, and e
 
 ## Selected Projects
 
+### [NYC Facade Risk Classification](https://github.com/koufosa/nyc-facade-inspection-risk)
+
+*Applied machine learning · Public data · Group project*
+
+Analyzed historical facade inspection outcomes using NYC building characteristics and earlier violations. The project compares classifiers on buildings held out from training.
+
+| Filings analyzed | Buildings | Naive Bayes ROC AUC |
+| :---: | :---: | :---: |
+| **53,498** | **15,795** | **0.708** |
+
+The archived group analysis includes a Random Forest with a **0.806 ROC AUC**. These are retrospective results; the project documents limitations in using current building data with historical inspections.
+
+`Python` `Pandas` `scikit-learn` `Classification`
+
+[**Explore repository →**](https://github.com/koufosa/nyc-facade-inspection-risk)
+
+---
+
 ### [Football Recruitment & Player Similarity](https://github.com/koufosa/football-recruitment-ml)
 
 *Applied machine learning · Sports analytics · Research*
